@@ -8,4 +8,10 @@
 
 รายวิชา: COM 1303 การพัฒนาเว็บขั้นพื้นฐาน
 
+ตัวอย่างงานครับ
 
+<img width="1477" height="732" alt="image" src="https://github.com/user-attachments/assets/7cd733da-5791-40ca-abcd-a52e0c777488" />
+
+นี้ลิงค์งานครับ
+
+https://wook-6.vercel.app/
